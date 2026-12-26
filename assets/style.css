@@ -1,0 +1,379 @@
+/* ==========================================================================
+   Letrash — faqja informative dhe ligjore
+   Pa varësi të jashtme, pa JavaScript, pa gjurmim.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Ngjyrat e markës */
+  --black: #0d0b0a;
+  --surface: #171310;
+  --surface-2: #1f1a15;
+  --line: #3a2f22;
+
+  --gold: #d9b45a;        /* tekst/aksente mbi të zezë — kontrast ~10:1 */
+  --gold-soft: #b8954a;
+  --red: #b3121f;         /* vetëm dekorative / sfonde */
+  --red-text: #ff6b61;    /* e kuqe e lexueshme mbi të zezë — kontrast ~6.5:1 */
+
+  --text: #efe8dc;        /* teksti kryesor — kontrast ~16:1 */
+  --muted: #bdb3a3;       /* teksti dytësor — kontrast ~9:1 */
+
+  --serif: Georgia, "Times New Roman", Times, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius: 10px;
+  --gutter: 16px;
+  --max: 70rem;
+  --measure: 44rem;       /* gjerësia e leximit për dokumentet ligjore */
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--gold); text-underline-offset: 0.18em; }
+a:hover { color: var(--text); }
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* Kalo te përmbajtja ----------------------------------------------------- */
+.skip-link {
+  position: absolute;
+  left: var(--gutter);
+  top: -100px;
+  z-index: 10;
+  background: var(--gold);
+  color: var(--black);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link:focus { top: var(--gutter); }
+
+/* Motivi dekorativ — rresht rombesh, i frymëzuar nga motivet tradicionale
+   shqiptare të qëndisjes dhe qilimave. Vetëm CSS. */
+.pattern-band {
+  height: 18px;
+  border-top: 1px solid var(--gold-soft);
+  border-bottom: 1px solid var(--gold-soft);
+  background:
+    conic-gradient(from 135deg at 50% 0, var(--red) 90deg, transparent 0) 0 1px / 16px 8px repeat-x,
+    conic-gradient(from -45deg at 50% 100%, var(--red) 90deg, transparent 0) 0 9px / 16px 8px repeat-x,
+    var(--black);
+}
+
+/* Koka ------------------------------------------------------------------ */
+.site-header { background: var(--black); }
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.brand {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-decoration: none;
+}
+.brand:hover { color: var(--gold); }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+}
+.brand img { width: 40px; height: 40px; border-radius: 8px; }
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  min-height: 44px;
+  line-height: 1.75;
+  border-radius: 6px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.975rem;
+}
+.site-nav a:hover { background: var(--surface-2); color: var(--gold); }
+.site-nav a[aria-current="page"] {
+  color: var(--gold);
+  box-shadow: inset 0 -2px 0 var(--gold);
+}
+
+@media (max-width: 639px) {
+  .site-nav { width: 100%; }
+  .site-nav ul { justify-content: space-between; gap: 0; }
+  .site-nav a { padding: 0.5rem 0.45rem; font-size: 0.95rem; }
+}
+
+/* Hero ------------------------------------------------------------------ */
+.hero {
+  text-align: center;
+  padding: 3rem 0 2.5rem;
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(179, 18, 31, 0.22), transparent 65%),
+    var(--black);
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 9vw, 3.75rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 1.25rem 0 0.5rem;
+}
+
+.hero .lead {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+.suits {
+  font-size: 1.5rem;
+  letter-spacing: 0.6em;
+  margin: 1.25rem 0 0;
+  padding-left: 0.6em; /* balancon letter-spacing */
+}
+.suit-gold { color: var(--gold); }
+.suit-red  { color: var(--red-text); }
+
+/* Logo e miratuar (assets/logo.png, e ridimensionuar për ueb) */
+.logo-slot {
+  width: 180px;
+  margin: 0 auto;
+}
+.logo-slot img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 14%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 0 60px rgba(217, 180, 90, 0.12);
+}
+
+/* Seksione dhe karta ------------------------------------------------------ */
+.section { padding: 2.5rem 0; }
+
+.section-title {
+  font-size: 1.5rem;
+  margin: 0 0 1.25rem;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+.card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem;
+}
+.card h3 { margin: 0 0 0.4rem; font-size: 1.2rem; }
+.card p { margin: 0; color: var(--muted); }
+
+.card a.stretched { color: var(--text); text-decoration: none; }
+.card a.stretched::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.card:hover { border-color: var(--gold-soft); }
+.card:focus-within { outline: 3px solid var(--gold); outline-offset: 3px; }
+.card a.stretched:focus-visible { outline: none; }
+
+.card .corner {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.8rem;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* Përmbajtje e papërfunduar ---------------------------------------------- */
+.pending {
+  border: 2px dashed var(--red-text);
+  background: rgba(179, 18, 31, 0.12);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  color: var(--text);
+}
+.pending::before {
+  content: "Në pritje";
+  display: inline-block;
+  background: var(--red);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+.pending p { margin: 0.25rem 0 0; }
+
+/* Dokumentet ligjore ---------------------------------------------------- */
+.doc { padding: 2.5rem 0 3rem; }
+
+.doc-inner {
+  max-width: var(--measure);
+  margin: 0 auto;
+}
+
+.doc h1 {
+  font-size: clamp(1.9rem, 6vw, 2.5rem);
+  color: var(--gold);
+  margin: 0 0 0.5rem;
+}
+
+.doc-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0 0 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.legal h2 {
+  font-size: 1.35rem;
+  margin: 2.25rem 0 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+.legal h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+.legal p, .legal li { line-height: 1.75; }
+.legal ul, .legal ol { padding-left: 1.4rem; }
+.legal li + li { margin-top: 0.35rem; }
+.legal strong { color: #fff; }
+
+.toc {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+}
+
+/* Kontakti -------------------------------------------------------------- */
+.contact-card {
+  background: var(--surface);
+  border: 1px solid var(--gold-soft);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem;
+  margin: 1.5rem 0;
+}
+.contact-card h2 { margin-top: 0; border: 0; padding: 0; }
+
+.email-link {
+  display: inline-block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  word-break: break-all;
+  padding: 0.35rem 0;
+}
+
+dl.details { margin: 1rem 0 0; }
+dl.details dt { color: var(--muted); font-size: 0.9rem; }
+dl.details dd { margin: 0 0 0.75rem; }
+
+/* Këmba ----------------------------------------------------------------- */
+.site-footer {
+  background: var(--black);
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+.footer-inner {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  display: grid;
+  gap: 0.75rem;
+}
+.footer-inner p { margin: 0; }
+.footer-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+.footer-nav a { display: inline-block; padding: 0.35rem 0; }
+
+/* Ekrane më të gjera ---------------------------------------------------- */
+@media (min-width: 640px) {
+  :root { --gutter: 24px; }
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .hero { padding: 4.5rem 0 3.5rem; }
+  .logo-slot { width: 220px; }
+  .footer-inner { grid-template-columns: 1fr auto; align-items: center; }
+}
+
+/* Printim — dokumentet ligjore në letër të bardhë ------------------------- */
+@media print {
+  :root { color-scheme: light; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .site-header, .site-footer, .pattern-band, .skip-link { display: none; }
+  .doc h1, .legal strong, h1, h2, h3 { color: #000; }
+  .doc-meta { color: #333; }
+  a { color: #000; }
+  .pending { border-color: #000; background: none; }
+}

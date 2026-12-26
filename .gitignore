@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Original logo artwork (1.6 MB, kept locally; the site uses the resized copies)
+/assets/logo.png
+
+# Private review notes (never commit or publish)
+/_private/

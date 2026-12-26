@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politika e Privatësisë — Letrash</title>
+  <meta name="description" content="Politika e Privatësisë e aplikacionit Letrash: cilat të dhëna mblidhen, si përdoren, sa kohë ruhen dhe si fshihet llogaria.">
+  <meta name="theme-color" content="#0d0b0a">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../"><img src="../assets/logo-96.jpg" alt="" width="40" height="40"><span>Letrash</span></a>
+      <nav class="site-nav" aria-label="Navigimi kryesor">
+        <ul>
+          <li><a href="../">Kreu</a></li>
+          <li><a href="../privacy/" aria-current="page">Privatësia</a></li>
+          <li><a href="../terms/">Kushtet</a></li>
+          <li><a href="../support/">Mbështetja</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="pattern-band" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap">
+      <article class="doc-inner">
+        <h1>Politika e Privatësisë</h1>
+        <p class="doc-meta">Përditësuar së fundi: <time datetime="2026-12-25">25 dhjetor 2026</time></p>
+
+        <div class="legal">
+          <p>Kjo politikë shpjegon cilat të dhëna mbledh aplikacioni <strong>Letrash</strong>, pse i mbledh, me kë i ndan, sa kohë i ruan dhe si mund ta fshini llogarinë tuaj. Letrash është aktualisht në <strong>fazë beta</strong>.</p>
+
+          <nav class="toc" aria-label="Përmbajtja">
+            <ol>
+              <li><a href="#kush">Kontrolluesi i të dhënave</a></li>
+              <li><a href="#llogarite">Llogaritë: mysafir dhe të regjistruara</a></li>
+              <li><a href="#te-dhenat">Të dhënat që mbledhim</a></li>
+              <li><a href="#nuk-mbledhim">Çfarë nuk mbledhim</a></li>
+              <li><a href="#perdorimi">Si i përdorim të dhënat dhe baza ligjore</a></li>
+              <li><a href="#lojtaret">Çfarë shohin lojtarët e tjerë</a></li>
+              <li><a href="#ofruesit">Ofruesit e shërbimeve</a></li>
+              <li><a href="#siguria">Siguria</a></li>
+              <li><a href="#ruajtja">Sa kohë i ruajmë të dhënat</a></li>
+              <li><a href="#fshirja">Fshirja e llogarisë</a></li>
+              <li><a href="#te-drejtat">Të drejtat tuaja</a></li>
+              <li><a href="#mosha">Mosha minimale</a></li>
+              <li><a href="#ndryshimet">Ndryshimet e kësaj politike</a></li>
+              <li><a href="#kontakti">Kontakti</a></li>
+            </ol>
+          </nav>
+
+          <h2 id="kush">1. Kontrolluesi i të dhënave</h2>
+          <p>Letrash operohet nga <strong>Franc Lule</strong>, person fizik me banim në Shqipëri („ne”), i cili është kontrolluesi i të dhënave personale që përpunohen përmes aplikacionit. Për çdo pyetje rreth privatësisë ose për të ushtruar të drejtat tuaja, na shkruani në <a href="mailto:rrenash.al@gmail.com">rrenash.al@gmail.com</a>.</p>
+
+          <h2 id="llogarite">2. Llogaritë: mysafir dhe të regjistruara</h2>
+          <p>Mund të luani në dy mënyra:</p>
+          <ul>
+            <li><strong>Si mysafir.</strong> Nuk kërkohet email ose fjalëkalim. Krijohet një llogari me një emër përdoruesi të gjeneruar automatikisht (p.sh. „Guest-Ab12Cd”). Llogaria hapet vetëm me një çelës hyrjeje të ruajtur në mënyrë të sigurt në pajisjen tuaj. Nëse ky çelës humbet, për shembull pasi dilni nga llogaria, nuk mund ta rikthejmë llogarinë.</li>
+            <li><strong>Me llogari të regjistruar.</strong> Hyni me email dhe fjalëkalim. Regjistrimin, verifikimin e email-it, hyrjen dhe rivendosjen e fjalëkalimit i menaxhon <strong>Amazon Cognito</strong>, shërbimi i hyrjes i Amazon Web Services. Kur regjistroheni, email-i dhe fjalëkalimi i dërgohen drejtpërdrejt Cognito-s, e cila e ruan email-in që në këtë moment, edhe para se të verifikohet. Ne nuk e shohim dhe nuk e ruajmë fjalëkalimin tuaj.</li>
+          </ul>
+          <p>Një llogari mysafiri mund të lidhet më vonë me një llogari të regjistruar. Kështu ruhen progresi, miqtë dhe sendet e lojës.</p>
+          <p>Për një llogari të regjistruar nevojiten email-i, fjalëkalimi dhe emri i përdoruesit. Pa to mund të luani si mysafir. Emri i shfaqur, avatari dhe njoftimet push janë opsionale.</p>
+
+          <h2 id="te-dhenat">3. Të dhënat që mbledhim</h2>
+
+          <h3>Llogaria dhe profili</h3>
+          <ul>
+            <li>Adresa e email-it, vetëm për llogaritë e regjistruara. Cognito e ruan që në regjistrim. Në profilin tonë të lojës e ruajmë vetëm pasi të jetë verifikuar.</li>
+            <li>Emri i përdoruesit dhe, nëse e vendosni, emri i shfaqur.</li>
+            <li>Avatari: një nga figurat e gatshme që vijnë me aplikacionin. Ruajmë vetëm se cilën figurë keni zgjedhur. Nuk mund të ngarkoni fotografi.</li>
+            <li>Konfirmimi se jeni 16 vjeç ose më shumë, si dhe koha e konfirmimit. Nuk kërkojmë datëlindjen dhe nuk e ruajmë moshën tuaj.</li>
+            <li>Identifikuesi i llogarisë në Amazon Cognito dhe datat e krijimit e të përditësimit të llogarisë.</li>
+          </ul>
+
+          <h3>Lojërat dhe progresi</h3>
+          <ul>
+            <li>Ndeshjet që luani: lojtarët në tryezë, letrat e hedhura, pikët, renditja dhe rezultati.</li>
+            <li>Historiku i ndeshjeve, statistikat, pikët e përvojës (XP), nivelet dhe trofetë.</li>
+            <li>Renditjet (leaderboards) që krijohen nga këto të dhëna.</li>
+          </ul>
+
+          <h3>Miqtë dhe lojërat me të tjerët</h3>
+          <ul>
+            <li>Kërkesat për miqësi dhe lista e miqve.</li>
+            <li>Dhomat private: emri i dhomës, kodi i saj dhe kush ka hyrë.</li>
+            <li>Ftesat për lojë. Ato skadojnë pas 10 minutash.</li>
+            <li>Gjendja juaj, që u shfaqet miqve tuaj: <em>online</em>, <em>larg</em>, <em>në lojë</em> ose <em>offline</em>. Kjo gjendje mbahet vetëm përkohësisht.</li>
+            <li>Reagimet me emoji gjatë ndeshjes. Ato u shfaqen lojtarëve në tryezë, por nuk ruhen.</li>
+          </ul>
+          <p>Biseda me shkrim (chat) gjatë ndeshjeve është e çaktivizuar në këtë fazë beta.</p>
+
+          <h3>Bllokimet dhe raportimet</h3>
+          <ul>
+            <li>Lojtarët që keni bllokuar.</li>
+            <li>Raportimet që bëni ose që bëhen për ju: arsyeja dhe, nëse e shkruani, një përshkrim deri në 500 shenja. Kur bëhet një raportim, ruajmë edhe një kopje të emrit dhe avatarit të lojtarit të raportuar, si dhe ndeshjen ose dhomën përkatëse.</li>
+          </ul>
+
+          <h3>Monedhat dhe sendet e lojës</h3>
+          <ul>
+            <li>Bilanci i monedhave dhe i gurëve të çmuar, rrotullimet e rrotës ditore (Rrotullo), sendet kozmetike dhe historiku i këtyre transaksioneve.</li>
+          </ul>
+
+          <h3>Njoftimet</h3>
+          <ul>
+            <li>Njoftimet brenda aplikacionit, për shembull për kërkesat për miqësi dhe ftesat për lojë.</li>
+            <li>Nëse i lejoni njoftimet push, ruajmë çelësin e njoftimeve të pajisjes (një „Expo push token”), platformën (iOS ose Android) dhe kohën kur u përdor për herë të fundit.</li>
+          </ul>
+
+          <h3>Të dhënat teknike</h3>
+          <ul>
+            <li>Kur aplikacioni komunikon me serverin tonë, serveri regjistron adresën IP, kohën, llojin dhe adresën e kërkesës, si dhe kodin e statusit të përgjigjes (p.sh. 200 ose 404). Përmbajtja e përgjigjes nuk regjistrohet. Çelësat e hyrjes nuk shkruhen në këto regjistra (logs).</li>
+            <li>Adresa IP përdoret edhe përkohësisht për të kufizuar kërkesat e tepërta dhe abuzimin.</li>
+          </ul>
+
+          <h3>Në pajisjen tuaj</h3>
+          <ul>
+            <li>Çelësat e hyrjes ruhen në hapësirën e sigurt të pajisjes (Keychain në iOS).</li>
+            <li>Cilësimet si muzika, efektet zanore, dridhja dhe gjuha ruhen vetëm në pajisje dhe nuk na dërgohen.</li>
+          </ul>
+
+          <h2 id="nuk-mbledhim">4. Çfarë nuk mbledhim</h2>
+          <ul>
+            <li>Aplikacioni nuk përmban mjete analitike, reklama ose gjurmim ndërmjet aplikacioneve dhe faqeve të tjera. Kjo nuk përfshin të dhënat që Apple mbledh vetë përmes TestFlight (shih pikën 7).</li>
+            <li>Nuk kërkojmë vendndodhjen, kontaktet, fotografitë ose mikrofonin.</li>
+            <li>Nuk kërkojmë datëlindjen ose dokumente identifikimi.</li>
+            <li>Nuk ka blerje me para brenda aplikacionit, prandaj nuk përpunojmë të dhëna pagese.</li>
+            <li>Nuk i shesim të dhënat tuaja.</li>
+          </ul>
+
+          <h2 id="perdorimi">5. Si i përdorim të dhënat dhe baza ligjore</h2>
+          <p>Të dhënat tuaja i përpunojmë vetëm për qëllimet më poshtë, mbi bazat e parashikuara në nenin 7 të ligjit nr. 124/2024 „Për mbrojtjen e të dhënave personale”. Pranimi i Kushteve të Shërbimit nuk është pëlqim për përpunimin e të dhënave.</p>
+
+          <h3>Kontrata</h3>
+          <p>Këto përpunime janë të nevojshme për t’ju ofruar shërbimin që kërkoni sipas <a href="../terms/">Kushteve të Shërbimit</a>:</p>
+          <ul>
+            <li>krijimi dhe mbajtja e llogarisë, si dhe hyrja në të;</li>
+            <li>ndeshjet, gjetja e kundërshtarëve, rezultatet, progresi dhe renditjet;</li>
+            <li>monedhat, shpërblimet dhe sendet e lojës;</li>
+            <li>miqtë, ftesat, dhomat private dhe njoftimet brenda aplikacionit;</li>
+            <li>përgjigjet ndaj mesazheve për mbështetje që lidhen drejtpërdrejt me përdorimin e shërbimit, p.sh. një problem me llogarinë ose me lojën.</li>
+          </ul>
+
+          <h3>Interesi i ligjshëm</h3>
+          <p>Këto përpunime bazohen në interesin tonë të ligjshëm për ta mbajtur Letrash të sigurt, të ndershëm dhe në punë:</p>
+          <ul>
+            <li>zbatimi i moshës minimale prej 16 vjeç, përmes konfirmimit të moshës;</li>
+            <li>siguria e shërbimit dhe parandalimi i abuzimit, p.sh. kufizimi i kërkesave të tepërta sipas adresës IP;</li>
+            <li>shqyrtimi i raportimeve dhe moderimi, për të zbatuar Kushtet e Shërbimit;</li>
+            <li>regjistrat teknikë të serverit dhe kopjet rezervë, për ta mbajtur shërbimin në punë dhe për të rregulluar defektet;</li>
+            <li>raportet e dështimeve dhe të përdorimit që Apple na vë në dispozicion përmes TestFlight, për të gjetur dhe rregulluar defektet;</li>
+            <li>përgjigjet ndaj mesazheve të tjera që na dërgoni, kur kjo është e arsyeshme.</li>
+          </ul>
+          <p>I kemi kufizuar këto përpunime në atë që nevojitet për qëllimin përkatës dhe kemi marrë parasysh që disa lojtarë mund të jenë 16 ose 17 vjeç. Mund ta kundërshtoni këtë përpunim në çdo kohë duke na shkruar.</p>
+
+          <h3>Pëlqimi</h3>
+          <p>Njoftimet push i dërgojmë vetëm nëse i lejoni në pajisje. Mund ta tërhiqni pëlqimin në çdo kohë duke i fikur njoftimet te cilësimet e telefonit. Pas kësaj telefoni nuk i shfaq më njoftimet. Çelësi i njoftimeve fshihet sipas pikës 9. Tërheqja e pëlqimit nuk ndikon në ligjshmërinë e përpunimit të kryer më parë.</p>
+
+          <h3>Detyrimi ligjor</h3>
+          <p>Kur na kërkoni të ushtroni të drejtat tuaja sipas pikës 11, i përpunojmë të dhënat e nevojshme për t’ju përgjigjur, siç na e kërkon ligji.</p>
+
+          <h2 id="lojtaret">6. Çfarë shohin lojtarët e tjerë</h2>
+          <ul>
+            <li>Emrin e përdoruesit, emrin e shfaqur dhe avatarin tuaj, në tryezë, në rezultate, në historikun e ndeshjeve, në renditje dhe në profilin tuaj.</li>
+            <li>Rezultatet e ndeshjeve që keni luajtur me ta, si dhe të dhënat që shfaqen në renditje dhe në profil.</li>
+            <li>Gjendjen tuaj (online, në lojë etj.). Këtë e shohin vetëm miqtë tuaj.</li>
+          </ul>
+          <p>Adresa juaj e email-it nuk u shfaqet lojtarëve të tjerë. Lojtarët që keni bllokuar nuk mund ta gjejnë profilin tuaj dhe as t’ju dërgojnë kërkesa për miqësi ose ftesa.</p>
+
+          <h2 id="ofruesit">7. Ofruesit e shërbimeve dhe përpunimi jashtë Shqipërisë</h2>
+          <p>Përdorim këta ofrues për ta mundësuar shërbimin. Secili merr vetëm të dhënat që i duhen për punën e vet:</p>
+          <ul>
+            <li><strong>Amazon Web Services (AWS)</strong>: serveri, baza e të dhënave, kopjet rezervë (backups) dhe regjistrat (logs). Të gjitha ndodhen në rajonin e Frankfurtit, në Gjermani. <strong>Amazon Cognito</strong>, po në Frankfurt, menaxhon email-in dhe fjalëkalimin e llogarive të regjistruara dhe dërgon email-et e verifikimit dhe të rivendosjes së fjalëkalimit.</li>
+            <li><strong>Expo</strong> (650 Industries, Inc., SHBA): dërgon njoftimet push. Expo merr çelësin e njoftimeve dhe përmbajtjen e njoftimit (p.sh. emrin e lojtarit që ju ftoi) dhe ia përcjell shërbimit të njoftimeve të Apple ose të Google.</li>
+            <li><strong>Apple TestFlight</strong> (Apple, SHBA): gjatë fazës beta aplikacioni shpërndahet përmes TestFlight. Apple mbledh vetë, sipas politikës së vet të privatësisë, të dhëna për instalimin, përdorimin dhe dështimet e aplikacionit, si dhe komentet që zgjidhni të dërgoni, dhe na i vë në dispozicion. Nëse ju kemi ftuar me email, në TestFlight ruhen email-i juaj dhe, nëse e kemi shënuar, emri juaj.</li>
+            <li><strong>Google (Gmail)</strong>: email-et që na dërgoni në adresën e mbështetjes merren dhe ruhen në një llogari Gmail.</li>
+            <li><strong>GitHub Pages</strong> (GitHub, SHBA): pret këtë faqe interneti. Faqja nuk përdor cookies ose mjete analitike. Kur vizitoni faqen, GitHub regjistron dhe ruan adresën tuaj IP për arsye sigurie, pavarësisht nëse keni hyrë ose jo në një llogari GitHub. GitHub i përpunon këto të dhëna sipas <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">deklaratës së vet të privatësisë</a>.</li>
+          </ul>
+          <p><strong>Përpunimi jashtë Shqipërisë.</strong> Të dhënat e aplikacionit ruhen në Gjermani, e cila është në listën e shteteve me nivel të mjaftueshëm mbrojtjeje të të dhënave personale të Komisionerit për të Drejtën e Informimit dhe Mbrojtjen e të Dhënave Personale (Vendimi nr. 1, datë 30.04.2025). Expo, Apple dhe GitHub janë kompani me seli në SHBA. Sipas po këtij vendimi, SHBA-ja konsiderohet me nivel të mjaftueshëm mbrojtjeje vetëm për kompanitë që aderojnë në Kuadrin e Privatësisë së të Dhënave BE–SHBA (EU–U.S. Data Privacy Framework). Expo deklaron në politikën e vet të privatësisë se aderon në këtë kuadër. Për më shumë informacion na shkruani.</p>
+          <p>Mund t’i japim të dhëna një autoriteti vetëm kur kjo kërkohet me ligj.</p>
+
+          <h2 id="siguria">8. Siguria</h2>
+          <p>Komunikimi ndërmjet aplikacionit dhe serverit është i enkriptuar (HTTPS). Disqet e serverit janë të enkriptuara, qasja në server është e kufizuar dhe çelësat e hyrjes nuk shkruhen në regjistra. Asnjë sistem nuk është plotësisht i sigurt, por përpiqemi t’i mbrojmë të dhënat në mënyrë të arsyeshme.</p>
+
+          <h2 id="ruajtja">9. Sa kohë i ruajmë të dhënat</h2>
+          <ul>
+            <li><strong>Të dhënat e llogarisë, të lojës dhe të miqve</strong> ruhen për sa kohë që llogaria ekziston. Aktualisht llogaritë joaktive nuk fshihen automatikisht.</li>
+            <li><strong>Çelësi i njoftimeve push</strong> fshihet kur e fshini llogarinë ose kur Apple ose Google na njoftojnë se nuk është më i vlefshëm. Kur dilni nga llogaria, aplikacioni përpiqet ta çregjistrojë çelësin, por kjo mund të mos arrihet, për shembull kur pajisja nuk ka internet. Në atë rast pajisja mund të vazhdojë të marrë njoftime për llogarinë derisa çelësi të zëvendësohet ose të bëhet i pavlefshëm. Njoftimet mund t’i fikni në çdo kohë te cilësimet e telefonit.</li>
+            <li><strong>Raportimet:</strong> një raportim i hapur ruhet derisa të shqyrtohet. Pas shqyrtimit, përshkrimi, kopja e emrit dhe avatarit dhe shënimi i shqyrtimit fshihen pas 30 ditësh. Arsyeja, vendimi dhe datat fshihen pas 180 ditësh.</li>
+            <li><strong>Regjistrat e serverit (logs)</strong> fshihen pas 14 ditësh.</li>
+            <li><strong>Email-et e mbështetjes</strong> ruhen në llogarinë Gmail dhe <strong>lista e testuesve në TestFlight</strong> ruhet gjatë fazës beta. Aktualisht nuk kemi caktuar një afat për fshirjen e tyre. Apple i ruan të dhënat e veta të TestFlight sipas politikës së vet të privatësisë.</li>
+            <li><strong>Kopjet rezervë</strong> të bazës së të dhënave fshihen pas 30 ditësh, ndërsa versionet e vjetra të tyre ruhen edhe 7 ditë të tjera. Kopjet e disqeve të serverit fshihen pas 7 ditësh.</li>
+          </ul>
+
+          <h2 id="fshirja">10. Fshirja e llogarisë</h2>
+          <p>Mund ta fshini llogarinë në çdo kohë brenda aplikacionit, si llogari mysafiri ashtu edhe llogari të regjistruar: <strong>Opsionet → Fshi Llogarinë</strong>. Hapat e plotë janë te faqja <a href="../support/#fshirja">Kontakti dhe Mbështetja</a>.</p>
+          <p>Fshirja është e përhershme. Llogaria bllokohet menjëherë dhe nuk mund të përdoret më. Fshirja përfundon zakonisht brenda pak minutash.</p>
+          <p><strong>Fshihen:</strong> email-i, emri i shfaqur, avatari, konfirmimi i moshës dhe lidhja me Amazon Cognito (vetë llogaria në Cognito fshihet gjithashtu), si dhe miqtë, bllokimet, ftesat, njoftimet, çelësat e njoftimeve push, XP, nivelet, trofetë, statistikat, monedhat, sendet e lojës, shpërblimet dhe raportimet e bëra për ju.</p>
+          <p><strong>Ruhen:</strong> ndeshjet e përfunduara (vendet në tryezë, letrat e hedhura, pikët dhe renditja), që rezultatet dhe historiku i lojtarëve të tjerë të mos ndryshojnë. Ato mbeten të lidhura me një profil të çaktivizuar, që ka vetëm një identifikues të brendshëm dhe një emër të rastësishëm (p.sh. „deleted_…”), pa email, emër të shfaqur ose avatar. Këto të dhëna nuk janë plotësisht anonime. Ruajmë gjithashtu një shënim të brendshëm për fshirjen (identifikuesin e llogarisë, gjendjen dhe datat e fshirjes). Aktualisht nuk kemi caktuar një afat për fshirjen e këtyre të dhënave. Emri juaj i përdoruesit lirohet dhe mund ta zgjedhë dikush tjetër.</p>
+          <p><strong>Raportimet që keni bërë ju:</strong> ato që janë shqyrtuar fshihen. Ato që janë ende të hapura mbeten për shqyrtim, por pa lidhjen me ju dhe pa përshkrimin që keni shkruar.</p>
+          <p><strong>Kopjet rezervë dhe regjistrat:</strong> të dhënat e fshira mund të mbeten në to derisa të skadojnë sipas afateve në pikën 9. Që një llogari e fshirë të mos rikthehet nga një kopje rezervë, ruajmë një shënim minimal (identifikuesin e llogarisë dhe kohën e fshirjes) derisa të skadojnë të gjitha kopjet rezervë që mund ta përmbajnë llogarinë.</p>
+          <p>Çinstalimi i aplikacionit <strong>nuk</strong> e fshin llogarinë.</p>
+
+          <h2 id="te-drejtat">11. Të drejtat tuaja</h2>
+          <ul>
+            <li>Profilin tuaj mund ta shihni në aplikacion. Me llogari të regjistruar mund të ndryshoni emrin e shfaqur dhe avatarin.</li>
+            <li>Mund ta fshini llogarinë vetë në aplikacion, në çdo kohë.</li>
+            <li>Mund të na shkruani për të kërkuar qasje në të dhënat tuaja ose një kopje të tyre, korrigjimin, fshirjen ose transferimin e tyre, kufizimin e përpunimit ose për të kundërshtuar një përpunim të caktuar.</li>
+            <li>Njoftimet push mund t’i fikni në çdo kohë te cilësimet e telefonit.</li>
+          </ul>
+          <p>Për të mbrojtur llogarinë tuaj, mund t’ju kërkojmë të vërtetoni se llogaria është e juaja, për shembull duke na shkruar nga adresa e email-it e llogarisë. Për llogaritë e mysafirëve nuk ka email, prandaj mënyra më e sigurt për t’i fshirë është brenda aplikacionit.</p>
+          <p>Nëse mendoni se të dhënat tuaja përpunohen në kundërshtim me ligjin, keni të drejtë të paraqisni ankesë te <strong>Komisioneri për të Drejtën e Informimit dhe Mbrojtjen e të Dhënave Personale</strong> – <a href="https://idp.al/">https://idp.al/</a>.</p>
+
+          <h2 id="mosha">12. Mosha minimale</h2>
+          <p>Letrash është vetëm për persona <strong>16 vjeç e lart</strong>. Para se të krijohet një llogari, aplikacioni ju kërkon të konfirmoni se keni mbushur 16 vjeç. Ky është një deklarim nga ana juaj, jo verifikim i moshës. Nëse përgjigjeni „Jo”, nuk krijohet asnjë llogari dhe përgjigjja nuk ruhet.</p>
+          <p>Nëse mësojmë se një llogari i përket dikujt nën 16 vjeç, mund ta pezullojmë ose ta fshijmë. Nëse jeni prind ose kujdestar dhe mendoni se fëmija juaj ka krijuar një llogari, na shkruani.</p>
+
+          <h2 id="ndryshimet">13. Ndryshimet e kësaj politike</h2>
+          <p>Kjo politikë mund të ndryshojë ndërsa aplikacioni zhvillohet. Data në krye të faqes tregon përditësimin e fundit. Ndryshimet e rëndësishme mund t’jua komunikojmë edhe përmes kanaleve të përshtatshme, për shembull në aplikacion, me email ose përmes TestFlight.</p>
+
+          <h2 id="kontakti">14. Kontakti</h2>
+          <p>Franc Lule — <a href="mailto:rrenash.al@gmail.com">rrenash.al@gmail.com</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pattern-band" aria-hidden="true"></div>
+    <div class="wrap footer-inner">
+      <p>© 2026 Letrash. Operuar nga Franc Lule.<br>
+        <a href="mailto:rrenash.al@gmail.com">rrenash.al@gmail.com</a></p>
+      <nav class="footer-nav" aria-label="Lidhjet e këmbës">
+        <ul>
+          <li><a href="../privacy/">Privatësia</a></li>
+          <li><a href="../terms/">Kushtet</a></li>
+          <li><a href="../support/">Mbështetja</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
